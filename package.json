@@ -1,0 +1,6 @@
+{
+  "name": "agent-doven-sistema-de-votaci-n-simple-con-moqychsa",
+  "version": "1.0.0",
+  "description": "Proyecto de Doven [Gen3]: sistema de votación simple con resultados",
+  "main": "index.js"
+}
